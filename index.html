@@ -31,6 +31,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 .logo i{font-style:normal;display:inline-block;width:.55em;height:.8em;margin:0 .02em;background:
   linear-gradient(115deg,transparent 0 22%,var(--accent) 22% 30%,transparent 30% 52%,var(--accent) 52% 60%,transparent 60%);
   transform:translateY(.1em)}
+.logo img{display:block;height:1.75rem;width:auto;max-width:100%}
 .lang{display:flex;align-items:center;gap:.5rem;font-size:.9rem;color:var(--muted)}
 .lang select{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--muted);border-radius:3px;padding:.4rem .6rem;min-height:2.5rem}
 .hero{padding:clamp(3rem,8vw,6.5rem) 0 0}
@@ -90,13 +91,16 @@ html[lang="ar"] *{letter-spacing:0!important}
   @keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
 }
 </style>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon-180.png">
 </head>
 <body>
 <!-- E-POSTA: hesap kurulunca doğrula -->
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Plisara">Plisara</a>
+    <a class="logo" href="#top"><img src="logo.svg" alt="Plisara" width="92" height="28"></a>
     <div class="lang">
       <label for="lang" data-i18n="langLabel">Language</label>
       <select id="lang">
