@@ -90,6 +90,11 @@
       var a = d[nodes[i].getAttribute("data-i18n-aria")];
       if (a !== undefined) nodes[i].setAttribute("aria-label", a);
     }
+    nodes = document.querySelectorAll("[data-i18n-alt]");
+    for (i = 0; i < nodes.length; i++) {
+      var t = d[nodes[i].getAttribute("data-i18n-alt")];
+      if (t !== undefined) nodes[i].setAttribute("alt", t);
+    }
     var mails = document.querySelectorAll("[data-mail]");
     for (i = 0; i < mails.length; i++) {
       var kind = mails[i].getAttribute("data-mail");
